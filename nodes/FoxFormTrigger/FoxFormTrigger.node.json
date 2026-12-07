@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-foxform.foxFormTrigger",
+	"node": "@mamutetech/n8n-nodes-foxform.foxFormTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing & Content", "Productivity"],

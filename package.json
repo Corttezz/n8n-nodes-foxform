@@ -1,5 +1,5 @@
 {
-  "name": "n8n-nodes-foxform",
+  "name": "@mamutetech/n8n-nodes-foxform",
   "version": "0.1.0",
   "description": "FoxForm nodes for n8n: trigger on new responses, read forms and responses, submit responses.",
   "license": "MIT",
@@ -54,5 +54,8 @@
   },
   "bugs": {
     "url": "https://github.com/Corttezz/n8n-nodes-foxform/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

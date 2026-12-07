@@ -1,4 +1,4 @@
-# n8n-nodes-foxform
+# @mamutetech/n8n-nodes-foxform
 
 n8n community nodes for [FoxForm](https://foxform.app): forms, quizzes and funnels with AI.
 
@@ -17,7 +17,7 @@ In FoxForm, open **MCP & API** and create an API key (it starts with `ff_live_`)
 
 ## Installation
 
-Follow the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and install `n8n-nodes-foxform`.
+Follow the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and install `@mamutetech/n8n-nodes-foxform`.
 
 ## Development
 
