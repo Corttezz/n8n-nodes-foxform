@@ -1,6 +1,6 @@
 {
   "name": "@mamutetech/n8n-nodes-foxform",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "FoxForm nodes for n8n: trigger on new responses, read forms and responses, submit responses.",
   "license": "MIT",
   "homepage": "https://foxform.app",
